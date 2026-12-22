@@ -1,16 +1,14 @@
-## Hi there 👋
+# Galalea Jack Kumanda
 
-<!--
-**Kumandajack/Kumandajack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python developer building web apps with Flask. freeCodeCamp grinder. SoloLearn Top 1%. INCT L4 graduate.
 
-Here are some ideas to get you started:
+- Building **Naki** - a Flask web project
+- Learning: Python, Flask, HTML, CSS
+- Based in South Africa
+- Self-taught
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+Python | Flask | Git | GitHub
+
+## Currently
+Turning Python projects into real websites people can use.
